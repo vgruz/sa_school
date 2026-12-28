@@ -2,7 +2,7 @@
 
 **Project:** Booking Management System (BMS) for EPAM: hotel and transport bookings
 **Role:** Solution Architect on the vendor side, responding to EPAM's RFP of June 10, 2016
-**Author:** [name] · **Version:** 1.0 · **Date:** December 2026
+**Author:** [Viktoryia Gruzitskaya] · **Version:** 1.0 · **Date:** December 2026
 
 **Homework tasks** and where each is answered:
 
