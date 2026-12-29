@@ -2,7 +2,7 @@
 
 **Project:** Booking Management System (BMS) for EPAM: hotel and transport bookings
 **Role:** Solution Architect on the vendor side, responding to EPAM's RFP of June 10, 2016
-**Author:** [Viktoryia Gruzitskaya] · **Version:** 1.0 · **Date:** December 2026
+**Author:** Viktoryia Gruzitskaya · **Version:** 1.0 · **Date:** December 2026
 
 **Homework tasks** and where each is answered:
 
@@ -199,14 +199,7 @@ High│  S18/S19 Uber and hotel platforms      │  S02 Head of Travel Departmen
 
 The RFP gives no targets, so all numbers are assumptions (A-39 to A-43). We will check them against baselines measured in Discovery.
 
-```mermaid
-flowchart LR
-    D1["D1 Manual booking is slow and expensive"] --> G1["G1 Automated search, booking and change handling"]
-    D1 --> G2["G2 Lower travel spend"]
-    D2["D2 EPAM's growth"] --> G3["G3 Configurable without the vendor"]
-    D3["D3 No single accurate view of bookings and costs"] --> G4["G4 Single source of truth and central reporting"]
-    D4["D4 Employee experience and safety"] --> G5["G5 Simple self-service and support in disruptions"]
-```
+![Drivers and goals](images/drivers_goals.png)
 
 | Driver | Goal | Objectives |
 |---|---|---|

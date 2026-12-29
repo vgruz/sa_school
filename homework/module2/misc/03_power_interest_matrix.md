@@ -40,44 +40,6 @@ High│  S18/S19 Uber and hotel platforms      │  S02 Head of Travel Departmen
 
 Within each quadrant, stakeholders are listed from the highest power down.
 
-<details>
-<summary>The same matrix as a Mermaid chart (renders on GitHub, or in VS Code with a Mermaid extension)</summary>
-
-```mermaid
-quadrantChart
-    title Power / Interest Matrix - Booking Management System
-    x-axis Low Interest --> High Interest
-    y-axis Low Power --> High Power
-    quadrant-1 Key players - Engage
-    quadrant-2 Keep satisfied - Communicate high level
-    quadrant-3 Minimal effort - Inform
-    quadrant-4 Keep informed - Communicate low level
-    S01 Sponsor: [0.45, 0.92]
-    S02 Head of Travel Dept: [0.85, 0.88]
-    S03 Travel Managers: [0.9, 0.45]
-    S04 Employees: [0.8, 0.2]
-    S06 Approvers: [0.58, 0.38]
-    S07 Finance: [0.68, 0.45]
-    S08 Procurement: [0.35, 0.65]
-    S09 Legal DPO: [0.18, 0.76]
-    S10 InfoSec: [0.28, 0.78]
-    S11 IT Support L1: [0.55, 0.15]
-    S12 CTC team: [0.44, 0.84]
-    S13 UPSA team: [0.25, 0.55]
-    S14 SSO team: [0.15, 0.6]
-    S15 HR Duty of Care: [0.6, 0.22]
-    S16-17 Manual suppliers: [0.75, 0.3]
-    S18-19 Uber and platforms: [0.12, 0.86]
-    S20 Notification providers: [0.1, 0.08]
-    S21 Local travel agencies: [0.38, 0.12]
-    S22 EPAM clients: [0.25, 0.2]
-    S23 Competitors: [0.3, 0.08]
-    S24 Shareholders: [0.08, 0.28]
-    S25-32 Vendor team: [0.95, 0.95]
-```
-
-</details>
-
 ## Engagement strategy per quadrant
 
 ### Key players: Engage (manage closely)
